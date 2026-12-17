@@ -1,13 +1,13 @@
 {
-  "version": "0.3.4",
-  "shellRelease": 67,
-  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.4",
-  "notes": "Кнопка «есть новая версия» подключена к публичному репозиторию релизов; импорт пакета убирает временные файлы; ручка ширины списка и пауза 30 с таймера автоблокировки.",
+  "version": "0.3.5",
+  "shellRelease": 68,
+  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.5",
+  "notes": "Ручки ширины больше не вырываются из курсора при масштабе интерфейса; проверка обновлений — пока раз в 30 минут; импорт пакета убирает временные файлы.",
   "published_at": "2026-12-17",
-  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.4/Coffer_0.3.4_amd64.deb",
-  "appimage_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.4/Coffer_0.3.4_amd64.AppImage",
+  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.5/Coffer_0.3.5_amd64.deb",
+  "appimage_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.5/Coffer_0.3.5_amd64.AppImage",
   "sha256": {
-    "Coffer_0.3.4_amd64.deb": "4821cb4feebc8e3ec4c5d2c0b9dd8309f426bbf4caba7f8ba0329702293f07fb",
-    "Coffer_0.3.4_amd64.AppImage": "9fecbebc5ff23ce209b42628118b19fac8977564b1340a04158466ba1727e110"
+    "Coffer_0.3.5_amd64.deb": "f1d1448c95963c2bb3cc8d245cbf5abe811748c6b28874032185b62ef195eaf7",
+    "Coffer_0.3.5_amd64.AppImage": "38ad0a2c59222de5bdba1c5bb85ab8c7f5f79048bd7aeb23bf8312304ead7dc7"
   }
 }
