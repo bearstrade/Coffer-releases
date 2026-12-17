@@ -1,11 +1,11 @@
 {
-  "version": "0.3.6",
-  "shellRelease": 69,
-  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.6",
-  "notes": "Вкладка «О программе»: что это за программа, что мы используем и проверка обновлений (частота 30 минут / 6 / 12 / 24 часа, по умолчанию 6 часов); баннер «Сейф открыт» — 3 секунды; релизы — только .deb.",
-  "published_at": "2026-12-17",
-  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.6/Coffer_0.3.6_amd64.deb",
+  "version": "0.3.7",
+  "shellRelease": 70,
+  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.7",
+  "notes": "Таймеры после сна (выход без «продления»), копирование только простым текстом, значок обновления на заблокированном экране, модалка обновления, фоновая проверка по частоте (30 минут / 6 / 12 / 24 часа); релизы — только .deb.",
+  "published_at": "2026-12-18",
+  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.7/Coffer_0.3.7_amd64.deb",
   "sha256": {
-    "Coffer_0.3.6_amd64.deb": "a6634620ac583d252d9b578104814935983cd1a80d5867f7c55ccf263fb34b99"
+    "Coffer_0.3.7_amd64.deb": "c282285c1739a5a75188c2c4a9f9eb2b96d3b24bd805cb3f9e4de17453dc6da2"
   }
 }
