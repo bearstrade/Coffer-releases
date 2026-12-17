@@ -1,13 +1,11 @@
 {
-  "version": "0.3.5",
-  "shellRelease": 68,
-  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.5",
-  "notes": "Ручки ширины больше не вырываются из курсора при масштабе интерфейса; проверка обновлений — пока раз в 30 минут; импорт пакета убирает временные файлы.",
+  "version": "0.3.6",
+  "shellRelease": 69,
+  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.6",
+  "notes": "Вкладка «О программе»: что это за программа, что мы используем и проверка обновлений (частота 30 минут / 6 / 12 / 24 часа, по умолчанию 6 часов); баннер «Сейф открыт» — 3 секунды; релизы — только .deb.",
   "published_at": "2026-12-17",
-  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.5/Coffer_0.3.5_amd64.deb",
-  "appimage_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.5/Coffer_0.3.5_amd64.AppImage",
+  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.6/Coffer_0.3.6_amd64.deb",
   "sha256": {
-    "Coffer_0.3.5_amd64.deb": "f1d1448c95963c2bb3cc8d245cbf5abe811748c6b28874032185b62ef195eaf7",
-    "Coffer_0.3.5_amd64.AppImage": "38ad0a2c59222de5bdba1c5bb85ab8c7f5f79048bd7aeb23bf8312304ead7dc7"
+    "Coffer_0.3.6_amd64.deb": "a6634620ac583d252d9b578104814935983cd1a80d5867f7c55ccf263fb34b99"
   }
 }
