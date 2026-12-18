@@ -1,11 +1,11 @@
 {
-  "version": "0.3.7",
-  "shellRelease": 70,
-  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.7",
-  "notes": "Таймеры после сна (выход без «продления»), копирование только простым текстом, значок обновления на заблокированном экране, модалка обновления, фоновая проверка по частоте (30 минут / 6 / 12 / 24 часа); релизы — только .deb.",
+  "version": "0.3.8",
+  "shellRelease": 71,
+  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.8",
+  "notes": "Обновление в один клик по кнопке «Обновить» (сама скачает, проверит, спросит пароль в системном окне и откроется обновлённой); внешние ссылки снова открываются в браузере; итог установки — при следующем запуске.",
   "published_at": "2026-12-18",
-  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.7/Coffer_0.3.7_amd64.deb",
+  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.8/Coffer_0.3.8_amd64.deb",
   "sha256": {
-    "Coffer_0.3.7_amd64.deb": "c282285c1739a5a75188c2c4a9f9eb2b96d3b24bd805cb3f9e4de17453dc6da2"
+    "Coffer_0.3.8_amd64.deb": "2a643c2aad3c92430bfefed0b2ea0f0fea1f9451a852eff26f03970534e87157"
   }
 }
