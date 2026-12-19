@@ -1,11 +1,11 @@
 {
-  "version": "0.3.10",
-  "shellRelease": 73,
-  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.10",
-  "notes": "Фоновая проверка обновлений не крутится раз в секунду, когда отметка не пишется (выключено/оффлайн); адрес своего relay https://… → wss://…/ws, мусор не затирает адрес.",
+  "version": "0.3.11",
+  "shellRelease": 74,
+  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.11",
+  "notes": "Устаревший вердикт из кеша после обновления больше не предлагает ту же версию (сразу «последняя»); карточка и «Обновить» — только для версии новее установленной; после установки вердикт и отметка проверки убираются.",
   "published_at": "2026-12-19",
-  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.10/Coffer_0.3.10_amd64.deb",
+  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.11/Coffer_0.3.11_amd64.deb",
   "sha256": {
-    "Coffer_0.3.10_amd64.deb": "169b73823246d5f2875db7f3bb7da55f95a0ee37859a1e01ef92e4e9ce41af47"
+    "Coffer_0.3.11_amd64.deb": "1d8234a452033a7e3c9436ee476e5b4bd8fc4fde51c5ac0212d417749d055e91"
   }
 }
