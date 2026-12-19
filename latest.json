@@ -1,11 +1,11 @@
 {
-  "version": "0.3.9",
-  "shellRelease": 72,
-  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.9",
-  "notes": "«О программе»: ссылка «Все релизы на GitHub» и кликабельная строка версии (страница релиза в браузере). Обновления видны и на заблокированном экране — карточка с кнопкой «Обновить».",
-  "published_at": "2026-12-18",
-  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.9/Coffer_0.3.9_amd64.deb",
+  "version": "0.3.10",
+  "shellRelease": 73,
+  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.10",
+  "notes": "Фоновая проверка обновлений не крутится раз в секунду, когда отметка не пишется (выключено/оффлайн); адрес своего relay https://… → wss://…/ws, мусор не затирает адрес.",
+  "published_at": "2026-12-19",
+  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.10/Coffer_0.3.10_amd64.deb",
   "sha256": {
-    "Coffer_0.3.9_amd64.deb": "7435b59f61ccec4dda0808c22e0286b972e8ffe5e878405ff08d1215e6ce0c89"
+    "Coffer_0.3.10_amd64.deb": "169b73823246d5f2875db7f3bb7da55f95a0ee37859a1e01ef92e4e9ce41af47"
   }
 }
