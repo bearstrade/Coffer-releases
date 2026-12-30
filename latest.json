@@ -1,1 +1,11 @@
-{"version": "0.3.20", "shellRelease": 93, "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.20", "notes": "Что нового в Coffer 0.3.20 (2026-12-30);Появилась «Ирида» — почта между пользователями Coffer: ящик, вложения, статусы доставки.;Импорт из Bitwarden и 1Password: предпросмотр и честный список того, что не переносится.;Дополнительные поля записей редактируются в записи и видны на карточках.;Coffer ID появился в шапке рядом с версией — копируется в один клик.;Исправили десятки мелких огрехов — от двойной отправки письма до кнопки «Открыть сейф».;Безопасность: Сервер больше не замирает под всплеском нагрузки, лимиты почтомата стали честными.;Безопасность: Секреты и тела писем больше не попадают в журнал сервера.", "published_at": "2026-12-30", "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.20/Coffer_0.3.20_amd64.deb", "sha256": {"Coffer_0.3.20_amd64.deb": "f59f9e0cf4bebdf87e46f20403daae33d821ed5f69a5fadb7309bd3f90c43d62"}}
+{
+  "version": "0.3.21",
+  "shellRelease": 94,
+  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.21",
+  "notes": "Что нового в Coffer 0.3.21 (2026-12-30);Почта самому себе снова работает у скрытых аккаунтов: письмо «Себе» из «Нового письма» уходит и доходит, как у всех.",
+  "published_at": "2026-12-30",
+  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.21/Coffer_0.3.21_amd64.deb",
+  "sha256": {
+    "Coffer_0.3.21_amd64.deb": "4c4bf85dd4bd211ed4679e67dc347a92f90d5810b2fb8a236fecaff1e502af48"
+  }
+}
