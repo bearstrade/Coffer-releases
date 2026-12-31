@@ -1,11 +1,11 @@
 {
-  "version": "0.3.21",
-  "shellRelease": 94,
-  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.21",
-  "notes": "Что нового в Coffer 0.3.21 (2026-12-30);Почта самому себе снова работает у скрытых аккаунтов: письмо «Себе» из «Нового письма» уходит и доходит, как у всех.",
-  "published_at": "2026-12-30",
-  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.21/Coffer_0.3.21_amd64.deb",
+  "version": "0.3.22",
+  "shellRelease": 96,
+  "url": "https://github.com/bearstrade/Coffer-releases/releases/tag/v0.3.22",
+  "notes": "Что нового в Coffer 0.3.22 (2026-12-31);Убрали двойные линии на границах колонок Ириды — разделитель один, ручки видны при наведении.;При смене аккаунта Ирида открывается с чистого листа — без папок и черновиков прошлого аккаунта.;Черновик нового письма подписан «(новое письмо)» вместо служебного «от new».;Настройки Ириды: скроллбар у правого края окна, а не в середине страницы.;Скачивание обновления видно: прогресс-бар идёт во время загрузки пакета (~52 МБ), а не стоит до конца.",
+  "published_at": "2026-12-31",
+  "deb_url": "https://github.com/bearstrade/Coffer-releases/releases/download/v0.3.22/Coffer_0.3.22_amd64.deb",
   "sha256": {
-    "Coffer_0.3.21_amd64.deb": "4c4bf85dd4bd211ed4679e67dc347a92f90d5810b2fb8a236fecaff1e502af48"
+    "Coffer_0.3.22_amd64.deb": "93c09746516160a7d2c18209dffa0dbed560d233d036c703eb4f3d04decaba4a"
   }
 }
